@@ -20,12 +20,12 @@ ratatui = "0.30.2"
 crossterm = "0.29.0"
 
 # Serialization
-serde = { version = "1.0.229", features = ["derive"] }
+serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
 
 # Crypto
 pbkdf2 = "0.13.0"
-sha2 = "0.11.2"
+sha2 = "0.11.3"
 aes-gcm = "0.11.1"
 md-5 = "0.11.0"
 hex = "0.4.3"
